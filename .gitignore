@@ -1,0 +1,14 @@
+# Verilator build directories
+obj_dir/
+obj_dir_*/
+
+# Simulation output
+*.vvp
+*.vcd
+*.fst
+
+# Temporary files
+*.log
+*.tmp
+*.o
+*.a
