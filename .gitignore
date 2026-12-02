@@ -12,3 +12,24 @@ obj_dir_*/
 *.tmp
 *.o
 *.a
+
+# Root-level generated files
+/baud_sim
+/link_test.exe
+/test.exe
+/test.cpp
+/build_log.txt
+
+# Generated coverage files
+/coverage.dat
+/coverage.info
+/coverage_annotated/
+/coverage_report/
+/edge_coverage.dat
+
+# Build artifacts
+*.exe
+*.o
+*.a
+*.vvp
+*.vcd
